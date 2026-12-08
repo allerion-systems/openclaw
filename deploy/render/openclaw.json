@@ -1,4 +1,7 @@
 {
+  "gateway": {
+    "resources": { "profile": "lean", "memoryBudgetMiB": 280 }
+  },
   "agents": {
     "defaults": {
       "model": { "primary": "openrouter/auto" }
